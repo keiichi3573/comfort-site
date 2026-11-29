@@ -1072,6 +1072,33 @@
     font-size: 0.88rem;
   }
 }
+
+/* スマホ用の採用情報リンク */
+.mobile-recruit-nav {
+  display: none;
+}
+
+@media (max-width: 1080px) {
+  .mobile-recruit-nav {
+    display: block;
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 9999;
+  }
+
+  .mobile-recruit-nav a {
+    display: inline-block;
+    padding: 10px 16px;
+    background: rgba(38, 30, 25, 0.9);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 6px;
+  }
+}
+    
   </style>
 </head>
 <body>
@@ -1092,6 +1119,11 @@
         <a href="#access">アクセス</a>
         <a href="recruit.html">採用情報</a>
       </div>
+    </div>
+
+        <!-- スマホ用 採用情報リンク -->
+    <div class="mobile-recruit-nav">
+      <a href="recruit.html">採用情報</a>
     </div>
 
     <div class="hero-inner">
